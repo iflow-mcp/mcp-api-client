@@ -1,5 +1,5 @@
 {
-  "name": "mcp-api-client",
+  "name": "@iflow-mcp/mcp-api-client",
   "version": "0.9.16",
   "description": "A Model Context Protocol (MCP) server that call APIs using YAML config files. ",
   "type": "module",
